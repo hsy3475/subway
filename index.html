@@ -1,0 +1,723 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ✅ SEO 기본 메타태그 -->
+    <title>써브웨이 코리아 | 신선한 샌드위치 · 온라인 주문 · 매장 찾기</title>
+    <meta
+      name="description"
+      content="써브웨이 코리아 공식 홈페이지. 에그마요, 이탈리안 비엠티, 비엘티 등 신선한 재료로 만든 다양한 샌드위치 메뉴를 만나보세요. 온라인 주문, 매장 찾기, 가맹 신청까지!"
+    />
+    <meta
+      name="keywords"
+      content="써브웨이, 서브웨이, 샌드위치, 서브웨이 메뉴, 서브웨이 주문, 서브웨이 가맹, 에그마요, 이탈리안비엠티, 비엘티, 신선한 샌드위치"
+    />
+    <meta name="author" content="Subway Korea" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- ✅ Open Graph (카카오톡·페이스북 공유 미리보기) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="써브웨이 코리아 | 신선한 샌드위치" />
+    <meta
+      property="og:description"
+      content="신선한 재료로 만드는 나만의 샌드위치. 써브웨이 코리아 공식 홈페이지에서 메뉴 소개, 온라인 주문, 매장 찾기를 이용하세요."
+    />
+    <meta
+      property="og:image"
+      content="https://www.subway.co.kr/images/common/logo_w.png"
+    />
+    <meta property="og:url" content="https://www.subway.co.kr" />
+    <meta property="og:site_name" content="써브웨이 코리아" />
+    <meta property="og:locale" content="ko_KR" />
+
+    <!-- ✅ Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="써브웨이 코리아 | 신선한 샌드위치" />
+    <meta
+      name="twitter:description"
+      content="신선한 재료로 만드는 나만의 샌드위치. 써브웨이 코리아 공식 홈페이지."
+    />
+    <meta
+      name="twitter:image"
+      content="https://www.subway.co.kr/images/common/logo_w.png"
+    />
+
+    <!-- ✅ 정규 URL (중복 페이지 방지) -->
+    <link rel="canonical" href="https://www.subway.co.kr" />
+
+    <link rel="stylesheet" href="style.css" />
+    <!-- cdnjs 링크 연결 -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <!-- 리믹스 아이콘 연결 -->
+
+    <!-- ✅ 구조화 데이터 (JSON-LD) : 구글 검색 결과에 사이트 정보 노출 -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "써브웨이 코리아",
+        "url": "https://www.subway.co.kr",
+        "logo": "https://www.subway.co.kr/images/common/logo_w.png",
+        "description": "신선한 재료로 만드는 나만의 샌드위치, 써브웨이 코리아",
+        "servesCuisine": "샌드위치",
+        "telephone": "02-797-5036",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "강남대로 535 프린스빌딩 15층",
+          "addressLocality": "서초구",
+          "addressRegion": "서울",
+          "addressCountry": "KR"
+        },
+        "sameAs": [
+          "https://www.facebook.com/subwaykorea",
+          "https://www.instagram.com/subwaykorea"
+        ]
+      }
+    </script>
+  </head>
+
+  <body>
+    <!-- =========================타이틀 ==============================-->
+    <!-- ✅ div → header (시맨틱: 페이지 헤더 영역) -->
+    <header class="top-bar-section" role="banner">
+      <div class="container">
+        <!-- 왼쪽 박스 -->
+        <div class="top-bar-left-box">
+          <div class="logo-box">
+            <!-- ✅ alt에 브랜드명 명시, title 추가 -->
+            <a
+              href="/"
+              title="써브웨이 코리아 홈으로 이동"
+              aria-label="써브웨이 코리아 홈"
+            >
+              <img
+                src="https://www.subway.co.kr/images/common/logo_w.png"
+                alt="써브웨이 코리아 로고"
+                width="202"
+                height="40"
+            /></a>
+            <!-- a태그 걸기!!!!!!!!!!! -->
+          </div>
+          <!-- 오른쪽 박스 -->
+        </div>
+        <div class="top-bar-right-box">
+          <div class="icon-box">
+            <div class="icon">
+              <a href="#" title="로그인 페이지로 이동"><span>로그인</span></a>
+            </div>
+            <div class="icon">·</div>
+            <div class="icon">
+              <a href="#" title="회원가입 페이지로 이동"
+                ><span>회원가입</span></a
+              >
+            </div>
+            <div class="icon">
+              <!-- ✅ 아이콘 전용 링크 → aria-label로 의미 전달 -->
+              <a href="#" title="언어 선택" aria-label="언어 선택">
+                <i class="fa-solid fa-globe" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- 감싸고있는 아이 하나 만들기 -->
+
+    <!--======================= 메인메뉴 =========================-->
+    <!-- ✅ div → nav + aria-label (시맨틱: 주요 내비게이션) -->
+    <div class="nav-section">
+      <nav aria-label="주요 메뉴">
+        <ul role="menubar">
+          <li role="none">
+            <a href="#" role="menuitem" title="써브웨이 메뉴 소개">메뉴소개</a>
+          </li>
+          <li role="none">
+            <a href="#" role="menuitem" title="써브웨이 이용방법">이용방법</a>
+          </li>
+          <li role="none">
+            <a href="#" role="menuitem" title="써브웨이 새소식">새소식</a>
+          </li>
+          <li role="none">
+            <a href="#" role="menuitem" title="써브웨이 소개">써브웨이</a>
+          </li>
+          <li role="none">
+            <a href="#" role="menuitem" title="가맹점 정보">가맹점</a>
+          </li>
+          <li role="none">
+            <a href="#" role="menuitem" title="온라인 주문하기">온라인주문</a>
+          </li>
+        </ul>
+
+        <!--======================== 서브 메뉴 ==========================-->
+        <div class="menu-2" aria-label="서브 메뉴">
+          <div class="container">
+            <ul aria-label="메뉴소개">
+              <li><a href="#" title="샌드위치 메뉴 보기">샌드위치</a></li>
+              <li><a href="#" title="랩·기타 메뉴 보기">랩·기타</a></li>
+              <li><a href="#" title="샐러드 메뉴 보기">샐러드</a></li>
+              <li><a href="#" title="아침메뉴 보기">아침메뉴</a></li>
+              <li><a href="#" title="스마일 썹 보기">스마일 썹</a></li>
+              <li><a href="#" title="단체메뉴 보기">단체메뉴</a></li>
+            </ul>
+            <ul aria-label="이용방법">
+              <li>
+                <a href="#" title="써브웨이 이용방법 안내">써브웨이 이용방법</a>
+              </li>
+              <li>
+                <a href="#" title="단체메뉴 이용방법 안내">단체메뉴 이용방법</a>
+              </li>
+              <li>
+                <a href="#" title="신선한 재료 소개 보기">신선한 재료 소개</a>
+              </li>
+              <li><a href="#" title="써브웨이 앱 이용방법">App 이용방법</a></li>
+            </ul>
+            <ul aria-label="새소식">
+              <li>
+                <a href="#" title="이벤트 및 프로모션 보기">이벤트·프로모션</a>
+              </li>
+              <li>
+                <a href="#" title="뉴스 및 공지사항 보기">뉴스·공지사항</a>
+              </li>
+              <li><a href="#" title="써브웨이 광고영상 보기">광고영상</a></li>
+            </ul>
+            <ul aria-label="써브웨이 소개">
+              <li>
+                <a href="#" title="써브웨이 역사 알아보기">써브웨이 역사</a>
+              </li>
+              <li>
+                <a href="#" title="써브웨이 약속 알아보기">써브웨이 약속</a>
+              </li>
+              <li>
+                <a href="#" title="샌드위치 아티스트 지원하기"
+                  >샌드위치 아티스트 지원</a
+                >
+              </li>
+              <li>
+                <a href="#" title="가까운 써브웨이 매장 찾기">매장찾기</a>
+              </li>
+            </ul>
+            <ul aria-label="가맹점">
+              <li>
+                <a href="#" title="써브웨이 프랜차이즈 안내"
+                  >써브웨이 프랜차이즈</a
+                >
+              </li>
+              <li>
+                <a href="#" title="가맹 관련 자주 묻는 질문">가맹관련 FAQ</a>
+              </li>
+              <li>
+                <a href="#" title="가맹 신청 및 문의하기">가맹신청·문의</a>
+              </li>
+              <li><a href="#" title="써브웨이 지사 안내">지사안내</a></li>
+              <li>
+                <a href="#" title="써브웨이 사업설명회 안내">사업설명회</a>
+              </li>
+            </ul>
+            <ul aria-label="온라인 주문">
+              <li><a href="#" title="FAST-SUB 빠른 주문">FAST-SUB</a></li>
+              <li><a href="#" title="HOME-SUB 홈 배달 주문">HOME-SUB</a></li>
+              <li><a href="#" title="단체 주문하기">단체주문</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+    <!-- ✅ div → main (시맨틱: 페이지 본문 시작) -->
+    <main id="main-content">
+      <!-- ===================== 메인배너 ==========================-->
+      <!-- ✅ div → section + aria-label -->
+      <section class="banner-img-section" aria-label="메인 배너">
+        <div class="img-box">
+          <!-- ✅ alt에 배너 내용 명시 -->
+          <img
+            src="https://www.subway.co.kr/upload/banner/%EC%B9%98%ED%82%A8%20%EC%8A%AC%EB%9D%BC%EC%9D%B4%EC%8A%A4_PC%20%EB%A9%94%EC%9D%B8%20%EB%B0%B0%EB%84%88_20230502092308075.jpg"
+            alt="써브웨이 치킨 슬라이스 신메뉴 프로모션 배너"
+            width="1920"
+          />
+        </div>
+        <!-- 버튼박스 -->
+        <div class="button-box">
+          <div class="block"></div>
+          <div class="banner-img-2">
+            <div class="container">
+              <div class="banner-box banner-left">
+                <div class="icon-span-box">
+                  <!-- ✅ 아이콘 alt 의미있게 -->
+                  <img
+                    src="https://www.subway.co.kr/images/main/icon_map.png"
+                    alt="지도 아이콘"
+                    width="24"
+                    height="30"
+                  />
+                  <span>매장찾기</span>
+                </div>
+              </div>
+              <div class="banner-box banner-right">
+                <div class="icon-span-box">
+                  <img
+                    src="https://www.subway.co.kr/images/main/icon_franchise.png"
+                    alt="가맹점 아이콘"
+                    width="34"
+                    height="30"
+                  />
+                  <span>가맹신청 · 문의</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--=========================== 서브웨이 상품리스트 제목 ===========================-->
+      <!-- ✅ div → section + aria-label -->
+      <section class="title-subway" aria-label="써브웨이 메뉴 목록">
+        <div class="container">
+          <div class="title-subway-box title-subway-box-1">
+            <div class="icon-text-box">
+              <img
+                src="https://www.subway.co.kr/images/main/bul_tit.png"
+                alt="써브웨이 로고 마크"
+                width="60"
+                height="60"
+              />
+              <!-- ✅ h1은 페이지에 1개만! 배너 타이틀은 h2로 -->
+              <h2>Subway's Menu</h2>
+            </div>
+          </div>
+          <div class="title-subway-box title-subway-box-3">
+            <ul aria-label="메뉴 카테고리 필터">
+              <li><a href="#" title="클래식 메뉴 보기">클래식</a></li>
+              <li>|</li>
+              <li>
+                <a href="#" title="프레쉬&라이트 메뉴 보기">프레쉬&라이트</a>
+              </li>
+              <li>|</li>
+              <li><a href="#" title="프리미엄 메뉴 보기">프리미엄</a></li>
+              <li>|</li>
+              <li><a href="#" title="아침메뉴 보기">아침메뉴</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!--========================== 서브웨이 상품리스트 ============================-->
+      <!-- ✅ div → section + aria-label -->
+      <section class="product-list" aria-label="써브웨이 샌드위치 메뉴 리스트">
+        <div class="container">
+          <div class="icon-atag" role="button" aria-label="이전 메뉴 보기">
+            <a href="#" title="이전 메뉴">
+              <i class="fa-solid fa-angle-left" aria-hidden="true"></i
+            ></a>
+          </div>
+          <!-- ✅ div → ul > li 구조로 시맨틱하게 (클래스 유지) -->
+          <ul class="product-list-img" role="list">
+            <li class="img-box">
+              <a href="#" title="에그마요 샌드위치 상세 보기">
+                <!-- ✅ alt에 메뉴명 + 설명 -->
+                <img
+                  src="https://www.subway.co.kr/images/menu/sandwich_cl06_01.jpg"
+                  alt="써브웨이 에그마요 샌드위치"
+                  width="260"
+              /></a>
+              <div class="text-box">
+                <div class="text text-1">
+                  <a href="#" title="에그마요 샌드위치 상세 보기">에그마요</a>
+                </div>
+                <div class="text text-2">
+                  <a href="#" title="에그마요 샌드위치 상세 보기">
+                    <!-- ✅ p태그 → br태그 -->
+                    부드러운 달걀과 고소한 마요네즈가 만나<br />
+                    더 부드러운 스테디셀러
+                  </a>
+                </div>
+              </div>
+            </li>
+            <li class="img-box">
+              <a href="#" title="이탈리안 비엠티 샌드위치 상세 보기">
+                <img
+                  src="https://www.subway.co.kr/images/menu/sandwich_cl01_01.jpg"
+                  alt="써브웨이 이탈리안 비엠티 샌드위치"
+                  width="260"
+              /></a>
+              <div class="text-box">
+                <div class="text text-1">
+                  <a href="#" title="이탈리안 비엠티 샌드위치 상세 보기"
+                    >이탈리안 비엠티</a
+                  >
+                </div>
+                <div class="text text-2">
+                  <a href="#" title="이탈리안 비엠티 샌드위치 상세 보기">
+                    <!-- ✅ p태그 → br태그 -->
+                    페퍼로니, 살라미 그리고 햄이 만들어내는 최상의<br />
+                    조화! 전세계가 사랑하는 써브웨이의 베스트셀러<br />
+                    Biggest Meatiest Tastiest, its' B.M.T!
+                  </a>
+                </div>
+              </div>
+            </li>
+            <li class="img-box">
+              <a href="#" title="비엘티 샌드위치 상세 보기">
+                <img
+                  src="https://www.subway.co.kr/images/menu/sandwich_cl02_01.jpg"
+                  alt="써브웨이 비엘티 샌드위치 베이컨 레터스 토마토"
+                  width="260"
+              /></a>
+              <div class="text-box">
+                <div class="text text-1">
+                  <a href="#" title="비엘티 샌드위치 상세 보기">비엘티</a>
+                </div>
+                <div class="text text-2">
+                  <a href="#" title="비엘티 샌드위치 상세 보기">
+                    <!-- ✅ p태그 → br태그 -->
+                    오리지널 아메리칸 스타일<br />
+                    베이컨의 풍미와 바삭함 그대로
+                  </a>
+                </div>
+              </div>
+            </li>
+            <li class="img-box">
+              <a href="#" title="햄 샌드위치 상세 보기">
+                <img
+                  src="https://www.subway.co.kr/images/menu/sandwich_cl04_01.jpg"
+                  alt="써브웨이 햄 샌드위치"
+                  width="260"
+              /></a>
+              <div class="text-box">
+                <div class="text text-1">
+                  <a href="#" title="햄 샌드위치 상세 보기">햄</a>
+                </div>
+                <div class="text text-2">
+                  <a href="#" title="햄 샌드위치 상세 보기">
+                    <!-- ✅ p태그 → br태그 -->
+                    기본 중에 기본!<br />
+                    풍부한 햄이 만들어내는<br />
+                    입 안 가득 넘치는 맛의 향연
+                  </a>
+                </div>
+              </div>
+            </li>
+          </ul>
+          <div class="icon-atag" role="button" aria-label="다음 메뉴 보기">
+            <a href="#" title="다음 메뉴">
+              <i class="fa-solid fa-angle-right" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!--========================= 서브웨이 컨텐츠 =======================-->
+      <!-- ✅ div → section + aria-label -->
+      <section class="content" aria-label="써브웨이 소개 및 새소식">
+        <div class="container">
+          <div class="bg-img-content">
+            <!-- 상단 이미지박스 -->
+            <div class="img-box-1">
+              <div class="img-1">
+                <img
+                  src="https://www.subway.co.kr/images/main/bg_utilization.png"
+                  alt="써브웨이 이용방법 안내 배경 이미지"
+                />
+
+                <!-- ✅ text-box를 img-1 좌측 상단에 absolute로 배치 -->
+                <div class="text-box">
+                  <a href="#" title="써브웨이 이용방법 보기">
+                    써브웨이를<br />
+                    제대로 즐기는 방법!
+                  </a>
+                </div>
+                <div class="button">
+                  <a href="#" title="써브웨이 이용방법 상세 보기"
+                    ><span>이용방법</span></a
+                  >
+                </div>
+
+                <div class="img-2">
+                  <img
+                    src="https://www.subway.co.kr/images/main/img_subway_history.png"
+                    alt="써브웨이 50년 브랜드 역사 소개 이미지"
+                  />
+
+                  <!-- ✅ img-2 text-box도 동일한 클래스로 통일 -->
+                  <div class="text-box">
+                    <a href="#" title="써브웨이 역사 보기">
+                      50년 역사를 가진<br />
+                      No.1 프랜차이즈의 성장기
+                    </a>
+                  </div>
+                  <div class="button">
+                    <a href="#" title="써브웨이 역사 상세 보기"
+                      ><span>서브웨이 역사</span></a
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- 하단 이미지 박스 -->
+            <!-- ✅ div → article (독립적인 새소식 콘텐츠 블록) -->
+            <article class="img-box-2" aria-label="써브웨이 새소식">
+              <div class="left-img">
+                <div class="logo-box">
+                  <img
+                    src="https://www.subway.co.kr/images/main/bul_tit.png"
+                    alt="써브웨이 로고 마크"
+                  />
+                  <div class="title-box"><h2>What's New</h2></div>
+                </div>
+                <div class="text-box">
+                  써브웨이의 다양한 소식을<br />
+                  빠르게 전달해드립니다.
+                </div>
+                <div class="right-text-box">
+                  <div class="text">
+                    <a
+                      href="#"
+                      title="써브웨이와 함께하는 채널A 하트시그널4 이벤트 보기"
+                      >써브웨이와 함께하는 채널A '하트시그널4'</a
+                    >
+                  </div>
+                  <div class="text">
+                    <a href="#" title="시스템 안정화 서버 점검 안내 보기"
+                      >시스템 안정화를 위한 서버 점검 안내</a
+                    >
+                  </div>
+                  <div class="text">
+                    <a href="#" title="써브웨이 샌드위치 가격 조정 안내 보기"
+                      >샌드위치 가격 조정 안내</a
+                    >
+                  </div>
+                  <div class="text text-4">
+                    <a href="#" title="새소식 더보기"><span>more</span></a>
+                  </div>
+                </div>
+              </div>
+              <div class="right-img">
+                <img
+                  src="https://www.subway.co.kr/upload/banner/%ED%95%98%ED%8A%B8%EC%8B%9C%EA%B7%B8%EB%84%904_%EB%A9%94%EC%9D%B8%ED%95%98%EB%8B%A8%EB%A1%A4%EB%A7%81%EB%B0%B0%EB%84%88_20230522103458820.jpg"
+                  alt="채널A 하트시그널4 써브웨이 협찬 이벤트 배너"
+                />
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!--============================ 퀵 메뉴 ==============================-->
+      <!-- ✅ div → nav + aria-label (퀵 메뉴도 내비게이션) -->
+      <nav class="footer-section" aria-label="퀵 메뉴">
+        <div class="container">
+          <!-- 1번 아이콘텍스트 -->
+          <div class="icon-text-box">
+            <div class="icon-text-list">
+              <div class="icon">
+                <a
+                  href="#"
+                  title="써브웨이 프랜차이즈 개설절차 및 투자비용 정보"
+                >
+                  <div class="icon-text">
+                    <img
+                      src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fdxkchk%2FbtshA4yFa7h%2FJ87ZLQIVeg0t20ZJak73C1%2Fimg.jpg"
+                      alt="써브웨이 프랜차이즈 아이콘"
+                      width="70"
+                      height="70"
+                    />
+                    <div class="text-box">
+                      <div class="text"><span>프랜차이즈</span></div>
+                      <div class="text text-2">
+                        <span>개설절차/투자비용 정보</span>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- 2번 아이콘텍스트 -->
+          <div class="icon-text-box">
+            <div class="icon-text-list">
+              <div class="icon">
+                <a href="#" title="써브웨이 수도권·지방 지사 정보 보기">
+                  <div class="icon-text">
+                    <img
+                      src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FGJt6I%2FbtshBkBbbug%2FAf7bFQnNEirgHfupkp7Ne0%2Fimg.jpg"
+                      alt="써브웨이 지사 안내 아이콘"
+                      width="70"
+                      height="70"
+                    />
+                    <div class="text-box">
+                      <div class="text"><span>지사안내</span></div>
+                      <div class="text text-2">
+                        <span>수도권/지방 지사정보</span>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- 3번 아이콘텍스트 -->
+          <div class="icon-text-box">
+            <div class="icon-text-list">
+              <div class="icon">
+                <a href="#" title="써브웨이 TV광고 및 동영상 보기">
+                  <div class="icon-text">
+                    <img
+                      src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FpOz2K%2FbtshFaLyi9a%2FXCkNhds32DjceyMyUTD3l0%2Fimg.jpg"
+                      alt="써브웨이 광고영상 아이콘"
+                      width="70"
+                      height="70"
+                    />
+                    <div class="text-box">
+                      <div class="text"><span>광고영상</span></div>
+                      <div class="text text-2"><span>TV광고/동영상</span></div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+          <!-- 4번 아이콘텍스트 -->
+          <div class="icon-text-box">
+            <div class="icon-text-list">
+              <div class="icon">
+                <a href="#" title="써브웨이 자주 묻는 질문 및 1:1 고객 문의">
+                  <div class="icon-text">
+                    <img
+                      src="https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbQUpCZ%2FbtshE9lzzLj%2FpXo5FSEDuUOAZxn4w8EBcK%2Fimg.jpg"
+                      alt="써브웨이 고객문의 아이콘"
+                      width="70"
+                      height="70"
+                    />
+                    <div class="text-box">
+                      <div class="text"><span>고객문의</span></div>
+                      <div class="text text-2">
+                        <span>자주하는 질문/1:1문의</span>
+                      </div>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </main>
+    <!-- main 닫기 -->
+
+    <!--============================== 푸터 ==============================-->
+    <!-- ✅ div → footer (시맨틱: 페이지 하단 정보) -->
+    <footer class="footer" role="contentinfo">
+      <div class="container">
+        <div class="top-footer">
+          <div class="text-box">
+            <div class="text">
+              <a href="#" title="써브웨이 이용약관 보기"
+                ><span>이용약관</span></a
+              >
+            </div>
+            <div class="text-1">
+              <a href="#" title="써브웨이 개인정보처리방침 보기"
+                ><span>개인정보처리방침</span></a
+              >
+            </div>
+            <div class="text">
+              <a href="#" title="써브카드 안내"><span>써브카드</span></a>
+            </div>
+            <div class="text">
+              <a href="#" title="점주 관리자 페이지"><span>점주관리자</span></a>
+            </div>
+            <div class="text">
+              <a href="#" title="Subway Listens 고객 의견 제출"
+                ><span>Subway Listens</span></a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="bottom-footer">
+          <div class="container-2">
+            <div class="text-box">
+              <div class="text-2">
+                <!-- ✅ address 태그로 회사 주소 시맨틱하게 -->
+                <address>
+                  <p>
+                    서울시 서초구 강남대로 535 프린스빌딩 15층 | 대표 : INSOO
+                    CHO(인수조) | 전화 :
+                    <a href="tel:0279755036">02-797-5036</a> | 사업자등록번호 :
+                    101-84-04143
+                  </p>
+                </address>
+              </div>
+              <div class="border-bottom"></div>
+              <div class="text-3">
+                <p>
+                  <small
+                    >SUBWAY® is a Registered Trademark of Subway IP LLC. © 2021
+                    Subway IP LLC. All Rights Reserved.</small
+                  >
+                </p>
+                <div class="img-box">
+                  <div class="img">
+                    <a
+                      href="#"
+                      title="써브웨이 코리아 페이스북 바로가기"
+                      aria-label="써브웨이 페이스북"
+                    >
+                      <i class="ri-facebook-box-fill" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                  <div class="img">
+                    <a
+                      href="#"
+                      title="써브웨이 코리아 인스타그램 바로가기"
+                      aria-label="써브웨이 인스타그램"
+                    >
+                      <i class="ri-instagram-fill" aria-hidden="true"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
+
+<!-- 배너 이미지 나중에 삽입 -->
+<!-- <div class="banner-img-section"> -->
+<!-- 배너 이미지1  -->
+<!-- <div class="img-box">
+    <img 
+        src="https://www.subway.co.kr/upload/banner/%ED%8A%B8%EB%9F%AC%ED%94%8C%20%EB%A7%88%EC%9A%94_PC%20%EB%A9%94%EC%9D%B8%20%EB%B0%B0%EB%84%88_20230502092508983.jpg"
+        alt=""
+      />
+      <div class="img-cursor">
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+    </div> -->
+<!-- 배너 이미지2 -->
+<!-- <img
+        src="https://www.subway.co.kr/upload/banner/%EC%B9%98%ED%82%A8%20%EC%8A%AC%EB%9D%BC%EC%9D%B4%EC%8A%A4_PC%20%EB%A9%94%EC%9D%B8%20%EB%B0%B0%EB%84%88_20230502092308075.jpg"
+        alt=""
+      /> -->
+<!-- 배너 이미지3 -->
+<!-- <img
+        src="https://www.subway.co.kr/upload/banner/main_PC_1920x440_20201006040046969.jpg"
+        alt=""
+      /> -->

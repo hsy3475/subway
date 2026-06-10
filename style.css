@@ -1,0 +1,1001 @@
+body,
+ul,
+li {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/*============================= 타이틀 ===============================*/
+.top-bar-section {
+  margin: 0 auto;
+  border-top: 5px solid #009223;
+}
+
+.top-bar-section > .container {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  box-sizing: border-box;
+  padding: 0 20px;
+  height: 85px;
+  position: relative;
+}
+
+/* 왼쪽 박스 */
+.top-bar-section > .container > .top-bar-left-box {
+  flex: 1;
+  display: flex;
+}
+
+/* 로고 → 정중앙 고정 */
+.top-bar-section > .container > .top-bar-left-box > .logo-box {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.top-bar-section > .container > .top-bar-left-box > .logo-box > img {
+  width: 202px;
+  height: 40px;
+  object-fit: cover;
+}
+
+/* 오른쪽 박스 */
+.top-bar-section > .container > .top-bar-right-box {
+  display: flex;
+  flex: 1;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.top-bar-section > .container > .top-bar-right-box > .icon-box {
+  display: flex;
+  justify-content: center;
+  width: 300px;
+}
+
+.top-bar-section > .container > .top-bar-right-box > .icon-box > .icon {
+  margin-left: 5px;
+  margin-right: 5px;
+}
+
+.top-bar-section
+  > .container
+  > .top-bar-right-box
+  > .icon-box
+  > .icon
+  > a
+  > span {
+  color: #666666;
+  font-size: 13px;
+}
+
+/*================================ 메인메뉴 ===============================*/
+.nav-section {
+  position: relative;
+}
+
+.nav-section > nav {
+  width: 100%;
+  max-width: 1920px;
+  height: 85px;
+  margin: 0 auto;
+}
+
+.nav-section > nav > ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* ✅ transition 추가 */
+.nav-section > nav > ul > li {
+  width: 165px;
+  margin-left: 10px;
+  margin-right: 10px;
+  padding: 20px 10px;
+  font-size: 18px;
+  color: #292929;
+  font-weight: bold;
+  letter-spacing: -0.04em;
+  transition:
+    color 0.3s,
+    font-weight 0.3s;
+}
+
+.nav-section > nav > ul > li > a {
+  display: block;
+}
+
+/* ✅ font-weight 추가 */
+.nav-section > nav > ul > li:hover {
+  color: #009223;
+  font-weight: 900;
+}
+
+/*======================== 서브메뉴 ========================*/
+.nav-section > nav > .menu-2 {
+  position: absolute;
+  background-color: #fff;
+  z-index: 1;
+  width: 100%;
+}
+
+.nav-section > nav > .menu-2 > .container {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 0 20px;
+}
+
+.nav-section > nav > .menu-2 > .container > ul {
+  width: 165px;
+  text-align: center;
+  margin: 0 10px;
+  padding: 10px;
+}
+
+/* ✅ transition 추가 */
+.nav-section > nav > .menu-2 > .container > ul > li {
+  width: 165px;
+  padding: 5px;
+  color: #666666;
+  font-size: 16px;
+  letter-spacing: -0.05em;
+  transition:
+    color 0.3s,
+    font-weight 0.3s;
+}
+
+.nav-section > nav > .menu-2 > .container > ul > li > a {
+  display: block;
+}
+
+/*======================== 서브메뉴 호버 ========================*/
+.nav-section > nav > .menu-2 {
+  display: none;
+}
+
+.nav-section > nav > ul:hover + .menu-2 {
+  display: block;
+}
+
+.nav-section > nav > .menu-2:hover {
+  display: block;
+}
+
+/* ✅ font-weight 추가 */
+.nav-section > nav > .menu-2 > .container > ul > li:hover {
+  color: #009223;
+  text-decoration: underline;
+  font-weight: 700;
+}
+
+/*========================== 메인배너 ==============================*/
+.banner-img-section {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.banner-img-section > .img-box > img {
+  width: 100%;
+  vertical-align: bottom;
+  display: block;
+}
+
+/* 버튼박스 */
+.button-box {
+  display: flex;
+  position: absolute;
+  top: 100%;
+  width: 100%;
+  transform: translateY(-50%);
+}
+
+.button-box > .block {
+  display: flex;
+  flex: 1;
+}
+
+.button-box > .banner-img-2 > .container {
+  display: flex;
+}
+
+.banner-left {
+  display: flex;
+  height: 80px;
+  width: 300px;
+  background-color: #ffce32;
+  border-top-left-radius: 30px;
+}
+
+.banner-left > .icon-span-box {
+  display: flex;
+  width: 300px;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner-left > .icon-span-box > img {
+  width: 24px;
+  height: 30px;
+}
+
+.banner-left > .icon-span-box > span {
+  color: #292929;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.banner-right {
+  display: flex;
+  height: 80px;
+  width: 300px;
+  background-color: #009223;
+  border-bottom-right-radius: 30px;
+}
+
+.banner-right > .icon-span-box {
+  display: flex;
+  width: 300px;
+  justify-content: center;
+  align-items: center;
+}
+
+.banner-right > .icon-span-box > img {
+  width: 34px;
+  height: 30px;
+}
+
+.banner-right > .icon-span-box > span {
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/*========================= 서브웨이 상품리스트 제목 ===========================*/
+.title-subway {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.title-subway > .container {
+  margin-top: 100px;
+  width: 100%;
+  max-width: 1170px;
+  display: flex;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 0 20px;
+}
+
+.title-subway > .container > .title-subway-box {
+  flex-grow: 1;
+  display: flex;
+}
+
+.title-subway > .container > .title-subway-box-1 > .icon-text-box > img {
+  width: 60px;
+  height: 60px;
+}
+
+.title-subway > .container > .title-subway-box-1 > .icon-text-box {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.title-subway > .container > .title-subway-box-1 > .icon-text-box > h1 {
+  position: absolute;
+  transform: translateX(15%);
+}
+
+.title-subway > .container > .title-subway-box-3 {
+  display: flex;
+  justify-content: end;
+}
+
+.title-subway > .container > .title-subway-box-3 > ul {
+  display: flex;
+  align-items: center;
+  margin-left: 200px;
+}
+
+.title-subway > .container > .title-subway-box-3 > ul > li {
+  font-size: 16px;
+  color: #666666;
+  margin-right: 10px;
+  font-weight: bold;
+}
+
+/*======================== 서브웨이 상품리스트 ==============================*/
+.product-list {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.product-list > .container {
+  width: 100%;
+  max-width: 1348px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  padding: 0 20px;
+}
+
+.product-list > .container > .icon-atag {
+  text-align: center;
+  margin-left: 58px;
+  margin-right: 58px;
+  /* ✅ 아이콘 호버 크기 커지게 */
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+/* ✅ 아이콘 호버 시 크기 커지게 */
+.product-list > .container > .icon-atag:hover {
+  transform: scale(1.3);
+}
+
+.product-list > .container > .icon-atag > a > i {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  line-height: 50px;
+}
+
+/* ✅ flex-wrap 제거 → 일렬 배치 */
+.product-list > .container > .product-list-img {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+}
+
+.product-list > .container > .product-list-img > .img-box {
+  width: 260px;
+  margin: 0 10px;
+}
+
+/* ✅ 이미지 호버 transition 추가 */
+.product-list > .container > .product-list-img > .img-box > a > img {
+  background-color: #999999;
+  width: 260px;
+  transition: opacity 0.3s;
+}
+
+.product-list > .container > .product-list-img > .img-box > a > img:hover {
+  opacity: 0.85;
+}
+
+.product-list > .container > .product-list-img > .img-box > .text-box {
+  width: 260px;
+}
+
+.product-list > .container > .product-list-img > .img-box > .text-box > .text {
+  text-align: center;
+}
+
+.product-list
+  > .container
+  > .product-list-img
+  > .img-box
+  > .text-box
+  > .text
+  > a {
+  display: block;
+}
+
+/* ✅ 상품명 호버 transition 추가 */
+.product-list
+  > .container
+  > .product-list-img
+  > .img-box
+  > .text-box
+  > .text-1
+  > a {
+  font-size: 18px;
+  color: #292929;
+  font-weight: bold;
+  margin: 3px 0 10px;
+  transition:
+    color 0.3s,
+    font-weight 0.3s;
+}
+
+.product-list
+  > .container
+  > .product-list-img
+  > .img-box
+  > .text-box
+  > .text-1
+  > a:hover {
+  color: #009223;
+  font-weight: 900;
+}
+
+.product-list
+  > .container
+  > .product-list-img
+  > .img-box
+  > .text-box
+  > .text-2
+  > a {
+  font-size: 13px;
+  color: #999999;
+  line-height: 21px;
+  opacity: 1;
+  letter-spacing: -0.04em;
+}
+
+/*========================== 서브웨이 컨텐츠 ============================*/
+.content > .container {
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.content > .container > .bg-img-content {
+  width: 100%;
+  height: 790px;
+  background-color: #a3a3a366;
+  margin-top: 193.83px;
+}
+
+/* 상단 이미지박스 */
+.content > .container > .bg-img-content > .img-box-1 {
+  padding-top: 80px;
+  display: flex;
+  justify-content: center; /* 추가 */
+}
+
+.content > .container > .bg-img-content > .img-box-1 > .img-1 {
+  position: relative; /* ✅ text-box absolute 기준점 */
+  display: flex;
+}
+
+.content > .container > .bg-img-content > .img-box-1 > img {
+  background-color: #999999;
+  object-fit: cover;
+}
+
+/* ✅ img-1 text-box → 좌측 상단 고정 */
+.content > .container > .bg-img-content > .img-box-1 > .img-1 > .text-box {
+  position: absolute;
+  top: 20px; /* ✅ 좌측 상단 붙이기 */
+  left: 20px;
+}
+
+/* ✅ img-1 text-box 안 a태그 스타일 (img-2랑 동일하게) */
+.content > .container > .bg-img-content > .img-box-1 > .img-1 > .text-box > a {
+  color: #fff;
+  font-size: 28px; /* ✅ img-2와 동일 */
+  font-weight: bold; /* ✅ img-2와 동일 */
+  line-height: 40px; /* ✅ img-2와 동일 */
+  letter-spacing: -0.03em;
+  display: block;
+}
+
+/*!!!!!!!!!!!!!!p태그를 2개 생성하면 행간이 겹치거나 벌어져요 ㅠㅠ !!!!!!!!!!!!*/
+.content > .container > .bg-img-content > .img-box-1 > .img-1 > .button {
+  position: absolute;
+  left: 41px;
+  bottom: 42px;
+  border-radius: 20px;
+  width: 92px;
+  height: 32px;
+  text-align: center;
+  line-height: 32px;
+}
+
+.content
+  > .container
+  > .bg-img-content
+  > .img-box-1
+  > .img-1
+  > .button
+  > a
+  > span {
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+}
+
+.content > .container > .bg-img-content > .img-box-1 > .img-1,
+.img-2 {
+  position: relative;
+}
+
+.content > .container > .bg-img-content > .img-box-1 > .img-1 > .img-2 > img {
+  width: 825px;
+  height: 300px;
+  object-fit: cover;
+  vertical-align: bottom;
+}
+
+/* ✅ img-2 text-box (기존 유지) */
+.content
+  > .container
+  > .bg-img-content
+  > .img-box-1
+  > .img-1
+  > .img-2
+  > .text-box {
+  color: #fff;
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 40px;
+  letter-spacing: -0.03em;
+  position: absolute;
+  left: 390px;
+  top: 20px;
+  display: block;
+}
+
+/* ✅ img-2 text-box 안 a태그도 동일하게 */
+.content
+  > .container
+  > .bg-img-content
+  > .img-box-1
+  > .img-1
+  > .img-2
+  > .text-box
+  > a {
+  color: #fff;
+  font-size: 28px;
+  font-weight: bold;
+  line-height: 40px;
+  letter-spacing: -0.03em;
+  display: block;
+}
+
+.content
+  > .container
+  > .bg-img-content
+  > .img-box-1
+  > .img-1
+  > .img-2
+  > .button {
+  position: absolute;
+  left: 390px;
+  bottom: 42px;
+  border: 2px solid #fff;
+  border-radius: 20px;
+  width: 128px;
+  height: 32px;
+  text-align: center;
+  line-height: 32px;
+}
+
+.content
+  > .container
+  > .bg-img-content
+  > .img-box-1
+  > .img-1
+  > .img-2
+  > .button
+  > a
+  > span {
+  width: 299px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #fff;
+}
+
+/*============================ 서브웨이 컨텐트 하단 이미지박스 ===========================*/
+.content > .container > .bg-img-content > .img-box-2 {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+.content > .container > .bg-img-content > .img-box-2 > .left-img {
+  margin-left: -3%;
+  background-color: #fff;
+  width: 870px;
+  height: 300px;
+  border-radius: 30px 0 30px 0;
+  position: relative;
+}
+
+.content > .container > .bg-img-content > .img-box-2 > .left-img > .logo-box {
+  display: flex;
+  position: relative;
+  margin-top: 10%;
+  margin-left: 5%;
+}
+
+.content
+  > .container
+  > .bg-img-content
+  > .img-box-2
+  > .left-img
+  > .logo-box
+  > .title-box
+  > h2 {
+  position: absolute;
+  color: #292929;
+  font-size: 30px;
+  font-weight: bold;
+  transform: translateX(-20%);
+}
+
+.content > .container > .bg-img-content > .img-box-2 > .left-img > .text-box {
+  text-align: center;
+  width: 195px;
+  margin-left: 5%;
+}
+
+.content
+  > .container
+  > .bg-img-content
+  > .img-box-2
+  > .left-img
+  > .logo-box
+  > .text-box
+  > p {
+  font-size: 16px;
+  color: #666666;
+}
+
+.content
+  > .container
+  > .bg-img-content
+  > .img-box-2
+  > .left-img
+  > .right-text-box {
+  width: 350px;
+  position: absolute;
+  transform: translate(100%, -75%);
+  margin-top: 20px;
+}
+
+.content
+  > .container
+  > .bg-img-content
+  > .img-box-2
+  > .left-img
+  > .right-text-box
+  > .text {
+  margin-bottom: 10px;
+}
+
+/* ✅ What's New 링크 호버 transition */
+.content
+  > .container
+  > .bg-img-content
+  > .img-box-2
+  > .left-img
+  > .right-text-box
+  > .text
+  > a {
+  font-size: 16px;
+  color: #666666;
+  transition:
+    color 0.3s,
+    font-weight 0.3s;
+}
+
+.content
+  > .container
+  > .bg-img-content
+  > .img-box-2
+  > .left-img
+  > .right-text-box
+  > .text
+  > a:hover {
+  color: #009223;
+  font-weight: 700;
+}
+
+.content
+  > .container
+  > .bg-img-content
+  > .img-box-2
+  > .left-img
+  > .right-text-box
+  > .text-4 {
+  margin-top: 20px;
+}
+
+.content > .container > .bg-img-content > .img-box-2 > .right-img {
+  margin-left: 30px;
+}
+
+.content > .container > .bg-img-content > .img-box-2 > .right-img > img {
+  width: 270px;
+  height: 300px;
+  object-fit: cover;
+  vertical-align: top;
+  border-top-right-radius: 30px;
+  border-bottom-left-radius: 30px;
+}
+
+/*================================ 퀵 메뉴 ====================================*/
+.footer-section {
+  padding-top: 40px;
+  padding-bottom: 37px;
+  width: 100%;
+  max-width: 1920px;
+  margin: 0 auto;
+}
+
+.footer-section > .container {
+  width: 100%;
+  max-width: 1348px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 0 20px;
+}
+
+.footer-section > .container > .icon-text-box {
+  margin: 0 auto;
+}
+
+.footer-section > .container > .icon-text-box > .icon-text-list {
+  margin: 0 40px;
+  width: 240px;
+}
+
+.footer-section
+  > .container
+  > .icon-text-box
+  > .icon-text-list
+  > .icon
+  > a
+  > .icon-text {
+  display: flex;
+  align-items: center;
+}
+
+.footer-section
+  > .container
+  > .icon-text-box
+  > .icon-text-list
+  > .icon
+  > a
+  > .icon-text
+  > img {
+  width: 70px;
+  height: 70px;
+  line-height: 70px;
+  object-fit: cover;
+}
+
+.footer-section
+  > .container
+  > .icon-text-box
+  > .icon-text-list
+  > .icon
+  > a
+  > .icon-text
+  > .text-box {
+  margin-left: 20px;
+}
+
+/* ✅ 퀵메뉴 호버 transition 추가 */
+.footer-section
+  > .container
+  > .icon-text-box
+  > .icon-text-list
+  > .icon
+  > a
+  > .icon-text
+  > .text-box
+  > .text
+  > span {
+  color: #292929;
+  font-size: 18px;
+  display: block;
+  transition:
+    color 0.3s,
+    font-weight 0.3s;
+}
+
+.footer-section
+  > .container
+  > .icon-text-box
+  > .icon-text-list
+  > .icon
+  > a:hover
+  > .icon-text
+  > .text-box
+  > .text
+  > span {
+  color: #009223;
+  font-weight: 900;
+}
+
+.footer-section
+  > .container
+  > .icon-text-box
+  > .icon-text-list
+  > .icon
+  > a
+  > .icon-text
+  > .text-box
+  > .text-2
+  > span {
+  color: #999999;
+  font-size: 13px;
+  display: block;
+  margin-top: 6px;
+  letter-spacing: -0.02em;
+}
+
+/*=============================== 푸터 ==================================*/
+.footer {
+  width: 100%;
+  max-width: 1920px;
+  padding: 22px 0;
+  margin: 0 auto;
+  background-color: #292929;
+  box-sizing: border-box;
+}
+
+.footer > .container {
+  width: 100%;
+  max-width: 1920px;
+  padding-left: 20%;
+  box-sizing: border-box;
+}
+
+.footer > .container > .top-footer {
+  border-bottom: 1px solid #666666;
+  padding-bottom: 10px;
+}
+
+.footer > .container > .top-footer > .text-box {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.footer > .container > .top-footer > .text-box > .text {
+  display: flex;
+  margin-right: 20px;
+}
+
+/* ✅ 푸터 링크 호버 transition 추가 */
+.footer > .container > .top-footer > .text-box > .text > a > span,
+.footer > .container > .top-footer > .text-box > .text-1 > a > span {
+  display: block;
+  font-size: 14px;
+  letter-spacing: -0.05em;
+  color: #666666;
+  transition:
+    color 0.3s,
+    font-weight 0.3s;
+}
+
+.footer > .container > .top-footer > .text-box > .text > a:hover > span,
+.footer > .container > .top-footer > .text-box > .text-1 > a:hover > span {
+  color: #fff;
+  font-weight: 900;
+}
+
+.footer > .container > .top-footer > .text-box > .text-1 {
+  margin-right: 20px;
+}
+
+.footer > .container > .top-footer > .text-box > .text-1 > a > span {
+  font-weight: bold;
+  color: #bbbbbb;
+}
+
+/* 푸터 바텀박스 */
+.footer > .container > .bottom-footer > .container-2 {
+  width: 100%;
+  max-width: 1130px;
+}
+
+.footer > .container > .bottom-footer > .container-2 > .text-box {
+  height: 60px;
+}
+
+.footer > .container > .bottom-footer > .container-2 > .text-box > .text-2 > p {
+  font-size: 13px;
+  color: #666666;
+  height: 1px;
+}
+
+.footer
+  > .container
+  > .bottom-footer
+  > .container-2
+  > .text-box
+  > .border-bottom {
+  width: 100%;
+}
+
+.footer > .container > .bottom-footer > .container-2 > .text-box > .text-3 {
+  display: flex;
+  position: relative;
+}
+
+.footer > .container > .bottom-footer > .container-2 > .text-box > .text-3 > p {
+  font-size: 13px;
+  color: #666666;
+}
+
+.footer
+  > .container
+  > .bottom-footer
+  > .container-2
+  > .text-box
+  > .text-3
+  > .img-box {
+  display: flex;
+  position: absolute;
+  transform: translateX(1000px);
+}
+
+.footer
+  > .container
+  > .bottom-footer
+  > .container-2
+  > .text-box
+  > .text-3
+  > .img-box {
+  display: flex;
+  height: 50px;
+}
+
+.footer
+  > .container
+  > .bottom-footer
+  > .container-2
+  > .text-box
+  > .text-3
+  > .img-box
+  > .img
+  > a
+  > i {
+  font-size: 40px;
+  object-fit: cover;
+  vertical-align: bottom;
+  margin-left: 10px;
+  color: #666666;
+}
+
+.footer
+  > .container
+  > .bottom-footer
+  > .container-2
+  > .text-box
+  > .text-3
+  > .img-box
+  > .img
+  > a
+  > i:hover {
+  color: #fff;
+}
+
+.footer > .container > .bottom-footer > .container-2 > .img-box {
+  display: flex;
+}
